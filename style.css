@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f7f9fa; /* ligeramente más claro */
+    color: #343a40; 
+}
+
+header {
+    background-color: #00897b; /* un verde un poco más vivo */
+    color: white;
+    padding: 25px 20px; 
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.08); /* sombra más sutil y moderna */
+    transition: background-color 0.3s ease;
+}
+
+header:hover {
+    background-color: #00796b; /* efecto al pasar el mouse */
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.header-info h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+.header-info h2 {
+    font-size: 1.4rem;
+    font-weight: 300;
+}
+
+.header-photo img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white; 
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px; 
+    margin-bottom: 25px; 
+    border-radius: 8px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+section h3 {
+    margin-bottom: 15px;
+    color: #26a69a; 
+    border-bottom: 3px dotted #26a69a; 
+    padding-bottom: 8px;
+    font-size: 1.5rem;
+}
+
+ul {
+    list-style-type: square; 
+    margin-left: 25px;
+    padding-top: 5px;
+    line-height: 1.8; /* más separación entre ítems */
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px; 
+    background-color: #26a69a; 
+    color: white;
+    margin-top: 40px; 
+    border-radius: 0; 
+    font-weight: 500;
+}
